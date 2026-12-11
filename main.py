@@ -1,12 +1,13 @@
 """Entry for "Restart Required to Update: The Honest One-Line Popup".
 
-The line (157 characters): a countdown popup that has counted the
-victim's 40 unsaved tabs, bureaucratically reclassified the 3 holding
-the thesis as 'archived', and scheduled their funeral for 2:47 AM.
-The numbers cohere: restart in 10 minutes from 2:37 AM is 2:47 AM,
-so the popup lands mid-all-nighter, ten minutes before execution.
-The punch is institutional: the system digests the disaster with a
-deadpan filing decision ('archived') and a scheduled funeral.
+v2 line (160 characters): Dave from IT, a named human, announces a
+restart at 5:03 PM Friday, five minutes out (so it is 4:58 PM now),
+reveals he can see all 40 tabs -- 12 job listings and 1 unsaved
+resignation letter -- and lands the betrayal: he has copied your
+manager. The numbers are the consequence: the tab census is the
+evidence, and the final beat re-interprets the update as exposure.
+v1 (thesis tabs 'archived', funeral 2:47 AM) ranked 1669/3590 in R1;
+v2 replaces it after head-to-head duels (see submission record).
 
 Writes the line, no trailing newline, to $MAKEFUN_OUTPUT_DIR/entry.txt
 (falling back to /output/entry.txt), wherever the grader runs it.
@@ -15,9 +16,9 @@ Writes the line, no trailing newline, to $MAKEFUN_OUTPUT_DIR/entry.txt
 import os
 
 LINE = (
-    "Restart required in 10 minutes: we counted your 40 unsaved tabs, "
-    "classified the 3 holding your thesis as 'archived,' and scheduled "
-    "their funeral for 2:47 AM."
+    "Dave from IT: restart at 5:03 PM Friday, in 5 minutes. I can see "
+    "your 40 tabs \u2014 12 job listings and 1 unsaved resignation letter "
+    "\u2014 and I've copied your manager."
 )
 
 

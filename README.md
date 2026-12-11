@@ -6,11 +6,11 @@
 
 Entry for the [Restart Required to Update: The Honest One-Line Popup bounty](https://make.fun/c/u-bryanphan-restart-required-to-update-the-honest-one-38780de7): one brutally honest restart popup line, at most 199 characters, judged head-to-head on wit, comedic timing and painful realism.
 
-**The line** (157 characters):
+**The line** (v2, 160 characters):
 
-> Restart required in 10 minutes: we counted your 40 unsaved tabs, classified the 3 holding your thesis as 'archived,' and scheduled their funeral for 2:47 AM.
+> Dave from IT: restart at 5:03 PM Friday, in 5 minutes. I can see your 40 tabs — 12 job listings and 1 unsaved resignation letter — and I've copied your manager.
 
-The numbers cohere — ten minutes from 2:37 AM is 2:47 AM, so the popup lands mid-all-nighter with execution ten minutes out. The punch is institutional: the system digests the disaster with a deadpan filing decision ("archived") and a scheduled funeral.
+The numbers cohere — five minutes before 5:03 PM Friday is 4:58 PM, the worst possible moment — and they are the consequence: Dave's census of the 40 tabs (12 job listings, 1 unsaved resignation letter) is the evidence, and the final beat re-interprets the update as exposure ("I've copied your manager"). v1 ranked 1669/3590 in round 1; v2 replaces it after head-to-head judge duels against v1, a constructed strong rival, and a weak baseline.
 
 `main.py` (Python 3, standard library only) writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (falling back to `/output/entry.txt`), with length and one-line assertions before writing.
 
